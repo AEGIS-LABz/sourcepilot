@@ -46,7 +46,7 @@ Set `APP_ORIGIN` only for Vercel **Production**, to the canonical production HTT
    - `SUPABASE_URL` and `SUPABASE_PUBLISHABLE_KEY`
    - `SCRAPINGDOG_API_KEY` and `GEMINI_API_KEY`
    - `CORS_ORIGINS=https://app.yourdomain.com`
-   - Optional `CORS_ORIGIN_REGEX=https://.*\\.vercel\\.app` if testing Vercel preview URLs
+   - Optional `CORS_ORIGIN_REGEX` anchored to your project and Vercel account, for example `^https://sourcepilot(?:-[a-z0-9-]+)?-YOUR-TEAM\.vercel\.app$`.
 3. Verify `GET https://<api-host>/api/v1/health` returns `{"status": "ok", "auth_configured": true, ...}`.
 
 ## 4. Frontend Hosting (Vercel)

@@ -33,4 +33,4 @@ services:
       - key: CORS_ORIGINS
         sync: false
       - key: CORS_ORIGIN_REGEX
-        value: ""
+        value: '^https://sourcepilot(?:-[a-z0-9-]+)?-sarvesh7\.vercel\.app$'
