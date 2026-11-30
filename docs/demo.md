@@ -2,6 +2,10 @@
 
 [Back to the project](../README.md)
 
+**[Open SourcePilot](https://sourcepilot-olive.vercel.app)** · **[Explore the public sample](https://sourcepilot-olive.vercel.app/sample)**
+
+The hosted app uses Vercel, Render and Supabase. Sign in for saved requests and live research. The public sample is an offline benchmark. The free Render backend can take longer to respond after inactivity; open the app before presenting.
+
 ## The 30-second explanation
 
 SourcePilot uses Scrapingdog to discover suppliers and retrieve product information. It converts the results into comparable offers, checks specifications and quantities, and computes purchasing plans under the buyer's constraints. Source evidence and unresolved information travel with the result.

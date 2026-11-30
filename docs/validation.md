@@ -16,6 +16,18 @@ Recorded for the current hackathon build before repository publication on 1 Dece
 
 The Actions badge reflects remote CI independently. Automated tests use isolated storage and blank provider keys. They do not demonstrate live supplier correctness.
 
+## Hosted deployment
+
+Verified on **1 December 2026**, Asia/Kolkata:
+
+- [SourcePilot frontend](https://sourcepilot-olive.vercel.app) on Vercel, with the Next.js app rooted at `apps/web`.
+- Render Docker API in Singapore, with Supabase Auth and Postgres configured.
+- **11/11 read-only deployment smoke checks passed** using `tools/smoke-deployment.py`: the home, login and sample pages; configured API and gateway health; unauthenticated private-route rejection on both services; allowed and rejected CORS origins; and rejected cross-site writes versus same-origin login requirements.
+- The public benchmark returned three labelled offline purchasing plans through the deployed API gateway.
+- The owner reported completing browser testing after deployment. This report is separate from the automated smoke checks and the earlier signed-in evaluation below.
+
+The free Render service sleeps when idle. Health flags establish that provider credentials are configured; they do not validate current provider quotas, supplier data, or a new research run. The deployment checks do not establish load capacity, uptime or recovery guarantees.
+
 ## Live-provider evaluation
 
 | Dataset | Observed outcome |

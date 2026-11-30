@@ -2,6 +2,8 @@
 
 This guide covers deploying **SourcePilot** with **Supabase** (Auth + Postgres/RLS), **Render** (FastAPI + OR-Tools CP-SAT backend), and **Vercel** (Next.js App Router + Same-Origin Gateway frontend).
 
+The current hackathon deployment is **[sourcepilot-olive.vercel.app](https://sourcepilot-olive.vercel.app)**. Its read-only deployment smoke checks passed on 1 December 2026. See [validation scope](validation.md#hosted-deployment) for exactly what was checked.
+
 ## Repository locations and deployment constraints
 
 | Component | Files / setting |

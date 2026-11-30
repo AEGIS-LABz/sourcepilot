@@ -1,31 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560">
-<defs><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#F7F8F3" stroke-opacity=".035"/></pattern></defs>
-<rect width="1200" height="560" rx="24" fill="#1B2923"/>
-<rect x="780" width="420" height="560" fill="url(#grid)"/>
-<path d="M830 0V560" stroke="#F7F8F3" stroke-opacity=".09"/>
-<g font-family="Inter, Segoe UI, Arial, sans-serif">
-<text x="64" y="72" font-size="13" font-weight="700" letter-spacing="3" fill="#C8E66B">B2B PROCUREMENT INTELLIGENCE</text>
-<text x="58" y="236" font-size="110" font-weight="750" letter-spacing="-6" fill="#F7F8F3">Source<tspan fill="#C8E66B" font-weight="500">Pilot</tspan></text>
-<text x="64" y="298" font-size="30" font-weight="550" letter-spacing="-.7" fill="#F7F8F3">Turn a parts list into a purchasing plan.</text>
-<text x="64" y="343" font-size="19" fill="#B3C0B4">Real supplier data. Exact quantities. Evidence you can inspect.</text>
-<path d="M64 390H736" stroke="#5F7063" stroke-opacity=".55"/>
-<text x="64" y="426" font-size="14" letter-spacing="1.3" fill="#C8E66B">SCRAPINGDOG</text>
-<text x="223" y="426" font-size="14" fill="#5F7063">/</text>
-<text x="250" y="426" font-size="14" letter-spacing="1.3" fill="#DCE3D7">GEMINI</text>
-<text x="346" y="426" font-size="14" fill="#5F7063">/</text>
-<text x="374" y="426" font-size="14" letter-spacing="1.3" fill="#DCE3D7">OR-TOOLS CP-SAT</text>
-<text x="64" y="512" font-size="12" letter-spacing="1.7" fill="#B3C0B4">BY SARVESH SEHRA</text>
-<text x="1136" y="512" text-anchor="end" font-size="12" letter-spacing="1.2" fill="#B3C0B4">BUILT FOR THE SCRAPINGDOG HACKATHON</text>
-<g transform="translate(885 148) scale(3.25)" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="580" viewBox="0 0 1200 580"><defs><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#B9FF66" stroke-opacity=".035"/></pattern><radialGradient id="halo"><stop stop-color="#B9FF66" stop-opacity=".19"/><stop offset="1" stop-color="#B9FF66" stop-opacity="0"/></radialGradient><linearGradient id="beam"><stop stop-color="#B9FF66"/><stop offset=".72" stop-color="#74EAD5"/><stop offset="1" stop-color="#74EAD5" stop-opacity="0"/></linearGradient><filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="7"/></filter></defs><g font-family="Inter, Segoe UI, Arial, sans-serif"><rect x="0" y="0" width="1200" height="580" rx="24" fill="#14251E" stroke="none" /><rect x="800" y="0" width="400" height="580" rx="0" fill="url(#grid)" stroke="none" /><circle cx="1003" cy="264" r="230" fill="url(#halo)"/><path d="M824 0V580" fill="none" stroke="#3B5446" stroke-opacity=".45"/><path d="M65 41H394" stroke="url(#beam)" stroke-width="2"/><text x="64" y="81" font-size="12" fill="#B9FF66" font-weight="700" letter-spacing="3">B2B PROCUREMENT INTELLIGENCE</text><text x="59" y="231" font-size="108" fill="#F7F8F3" font-weight="750" letter-spacing="-6">Source</text><text x="386" y="231" font-size="108" fill="#B9FF66" font-weight="500" letter-spacing="-6">Pilot</text><text x="64" y="294" font-size="29" fill="#F7F8F3" font-weight="550" letter-spacing="-.7">Turn a parts list into a purchasing plan.</text><text x="64" y="337" font-size="18" fill="#B0C5B6" font-weight="400" >Real supplier data. Exact quantities. Evidence you can inspect.</text><rect x="64" y="382" width="156" height="32" rx="8" fill="#20362C" stroke="#3B5446" /><text x="78" y="403" font-size="11" fill="#B9FF66" font-weight="600" letter-spacing="1.2">SCRAPINGDOG</text><rect x="232" y="382" width="101" height="32" rx="8" fill="#20362C" stroke="#3B5446" /><text x="246" y="403" font-size="11" fill="#74EAD5" font-weight="600" letter-spacing="1.2">GEMINI</text><rect x="345" y="382" width="192" height="32" rx="8" fill="#20362C" stroke="#3B5446" /><text x="359" y="403" font-size="11" fill="#B9FF66" font-weight="600" letter-spacing="1.2">OR-TOOLS CP-SAT</text><rect x="861" y="125" width="278" height="310" rx="24" fill="#20362C" stroke="#3B5446" /><path d="M882 126H1002" stroke="#B9FF66" stroke-opacity=".45" stroke-width="2"/><g transform="translate(909 176) scale(2.85)" fill="none">
   <rect width="64" height="64" rx="16" fill="#263D35"/>
   <g transform="rotate(-20 32 32)" stroke-width="5" stroke-linejoin="round">
     <rect x="13" y="13" width="25" height="25" rx="6.5" stroke="#F7F8F3"/>
-    <rect x="26" y="26" width="25" height="25" rx="6.5" stroke="#C8E66B"/>
+    <rect x="26" y="26" width="25" height="25" rx="6.5" stroke="#B9FF66"/>
     <path d="M38 25v6.5" stroke="#263D35" stroke-width="9"/>
     <path d="M38 24v7.5" stroke="#F7F8F3" stroke-linecap="round"/>
   </g>
-</g>
-<text x="989" y="397" text-anchor="middle" font-size="13" letter-spacing="1.4" fill="#C8E66B">DISCOVER · VERIFY · DECIDE</text>
-</g>
-<path d="M24 556H1176" stroke="#C8E66B" stroke-width="4"/>
-</svg>
+</g><circle cx="896" cy="397" r="4" fill="#B9FF66"/><text x="909" y="401" font-size="11" fill="#B0C5B6" font-weight="500" letter-spacing=".7">DISCOVER / VERIFY / DECIDE</text><path d="M1139 278h34v-77" stroke="#74EAD5" stroke-opacity=".32" fill="none"/><circle cx="1173" cy="201" r="3" fill="#74EAD5"/><path d="M64 481H1136" stroke="#3B5446"/><text x="64" y="530" font-size="12" fill="#B0C5B6" font-weight="500" letter-spacing="1.5">BY SARVESH SEHRA</text><text x="1136" y="530" font-size="11" fill="#B0C5B6" font-weight="500" text-anchor="end" letter-spacing="1.1">BUILT FOR THE SCRAPINGDOG HACKATHON</text><path d="M24 577H1176" stroke="url(#beam)" stroke-width="3"/></g></svg>

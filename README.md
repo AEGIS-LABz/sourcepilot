@@ -1,15 +1,21 @@
 <div align="center">
 
-![SourcePilot — turn a parts list into a purchasing plan](assets/readme/hero.png)
+[![SourcePilot — turn a parts list into a purchasing plan](assets/readme/hero.png)](https://sourcepilot-olive.vercel.app)
+
+<a href="https://sourcepilot-olive.vercel.app"><img src="assets/readme/open-app.png" alt="Open the live SourcePilot app" width="220" height="48"></a>
+&nbsp;
+<a href="docs/demo.md"><img src="assets/readme/judge-guide.png" alt="Read the two-minute judge walkthrough" width="220" height="48"></a>
 
 **Scrapingdog-powered B2B procurement. Source-linked offers. Exact purchasing quantities.**
 
 [![SourcePilot checks](https://github.com/playxgaming/sourcepilot/actions/workflows/ci.yml/badge.svg)](https://github.com/playxgaming/sourcepilot/actions/workflows/ci.yml)
-[![Scrapingdog](https://img.shields.io/badge/Scrapingdog-Powered-263D35?style=flat-square&labelColor=1B2923)](docs/scrapingdog.md)
+[![Scrapingdog](https://img.shields.io/badge/Scrapingdog-Powered-B9FF66?style=flat-square&labelColor=1B2923)](docs/scrapingdog.md)
 [![Build](https://img.shields.io/badge/Build-Hackathon_MVP-263D35?style=flat-square&labelColor=1B2923)](docs/demo.md)
 [![License](https://img.shields.io/badge/License-Custom_noncommercial-263D35?style=flat-square&labelColor=1B2923)](LICENSE)
 
-[Judge walkthrough](docs/demo.md) · [Scrapingdog integration](docs/scrapingdog.md) · [Architecture](docs/architecture.md) · [Run locally](#run-locally)
+[Try the sample](https://sourcepilot-olive.vercel.app/sample) · [Scrapingdog integration](docs/scrapingdog.md) · [Architecture](docs/architecture.md) · [Run locally](#run-locally)
+
+Live research requires sign-in. The public sample uses labelled offline data and spends no live credits.
 
 </div>
 
@@ -20,6 +26,8 @@ A robotics lab needs development boards, sensors and workshop supplies. The buye
 SourcePilot turns that work into a reviewable workflow:
 
 **Parts list → live supplier research → compatibility checks → purchasing plans → buyer review.**
+
+![Source-linked offers, exact order quantities and buyer-reviewed decisions](assets/readme/decision-layer.png)
 
 ![Actual SourcePilot purchasing workspace](assets/readme/workspace.png)
 
@@ -77,6 +85,9 @@ When a wire listing does not establish its sold length or required conductor typ
 
 ![SourcePilot system flow](assets/readme/architecture.png)
 
+<details>
+<summary><strong>Explore the editable system flow</strong></summary>
+
 ```mermaid
 flowchart TD
     A[Text, BOM or quotation] --> B[Structured extraction and buyer review]
@@ -91,10 +102,12 @@ flowchart TD
     J --- H
     H --> K[Recovery scenarios using saved offers]
     classDef main fill:#263D35,color:#F7F8F3,stroke:#5F7063;
-    classDef accent fill:#C8E66B,color:#1B2923,stroke:#263D35;
+    classDef accent fill:#B9FF66,color:#1B2923,stroke:#263D35;
     class A,B,D,E,F,H,I,J,K main;
     class C,G accent;
 ```
+
+</details>
 
 Gemini structures input and drafts text. Python computes financial totals. CP-SAT selects purchasing combinations. Optimality applies to the **captured offers and modelled constraints**, not the whole internet.
 
@@ -125,6 +138,8 @@ Gemini structures input and drafts text. Python computes financial totals. CP-SA
 | Signed-in workflows | Research, persisted plans, offer decisions, recalculation and CSV export exercised |
 
 GitHub Actions runs the API and frontend checks without production credentials. The badge reports the remote workflow's actual status. Local verification is not a production-readiness certification.
+
+The hosted app also passed **11 deployment smoke checks on 1 December 2026**: public pages, configured backend and gateway health, CORS, unauthenticated isolation and cross-site write protection. These read-only checks do not start provider research. [Deployment verification →](docs/validation.md#hosted-deployment)
 
 The live evaluation also exercised four sourcing datasets producing 30 offer records, quotation arithmetic through real Gemini responses, research reconnects and zero-extra-scrape recovery simulations. Offer counts describe records, not unique suppliers. [Validation scope →](docs/validation.md)
 
