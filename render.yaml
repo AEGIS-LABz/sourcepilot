@@ -2,6 +2,10 @@ services:
   - type: web
     name: sourcepilot-api
     runtime: docker
+    plan: free
+    region: singapore
+    branch: main
+    autoDeployTrigger: checksPass
     dockerfilePath: ./apps/api/Dockerfile
     dockerContext: .
     healthCheckPath: /api/v1/health
@@ -20,7 +24,13 @@ services:
         sync: false
       - key: GEMINI_MODEL
         value: gemini-3.8-flash
+      - key: SCRAPINGDOG_MAX_CONCURRENCY
+        value: "5"
+      - key: SCRAPINGDOG_RUN_CREDIT_BUDGET
+        value: "1500"
+      - key: SCRAPINGDOG_DAILY_CREDIT_BUDGET
+        value: "15000"
       - key: CORS_ORIGINS
         sync: false
       - key: CORS_ORIGIN_REGEX
-        sync: false
+        value: ""

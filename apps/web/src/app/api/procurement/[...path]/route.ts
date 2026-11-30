@@ -2,6 +2,9 @@ import { NextRequest } from "next/server";
 import { createClient } from "@/lib/supabase/server";
 import { readRequestBody, RequestBodyTooLarge } from "@/lib/request-body";
 
+// Research runs on Render; this gateway streams persisted events and supports reconnects.
+export const maxDuration = 300;
+
 async function forward(request: NextRequest, context: { params: Promise<{ path: string[] }> }) {
   const { path } = await context.params;
   if (path[0] !== "api" || path[1] !== "v1" || path.some(p => p === "." || p === ".." || /[\\/]/.test(p))) {
@@ -45,7 +48,8 @@ async function forward(request: NextRequest, context: { params: Promise<{ path: 
   if (cursor) headers.set("Last-Event-ID", cursor);
   let body: ArrayBuffer | undefined;
   if (mutating) {
-    const limit = 11 * 1024 * 1024;
+    // Leave headroom below Vercel's default 4.5 MB request cap, including multipart fields.
+    const limit = 4_400_000;
     if (Number(request.headers.get("content-length")) > limit) return Response.json({ detail: "Upload too large" }, { status: 413 });
     try { body = await readRequestBody(request.body, limit); }
     catch (error) {
@@ -55,7 +59,11 @@ async function forward(request: NextRequest, context: { params: Promise<{ path: 
     }
   }
   try {
-    const base = (process.env.API_INTERNAL_URL || "http://127.0.0.1:8000").replace(/\/$/, "");
+    const configuredBase = process.env.API_INTERNAL_URL;
+    if (!configuredBase && process.env.NODE_ENV === "production") {
+      return Response.json({ detail: "Procurement API is not configured." }, { status: 503 });
+    }
+    const base = (configuredBase || "http://127.0.0.1:8000").replace(/\/$/, "");
     const target = new URL(`${base}/${path.map(encodeURIComponent).join("/")}`);
     target.search = request.nextUrl.search;
     const upstream = await fetch(target, { method: request.method, headers, body, cache: "no-store", signal: request.signal, redirect: "error" });

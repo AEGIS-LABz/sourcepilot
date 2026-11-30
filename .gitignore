@@ -6,6 +6,18 @@
 !.env.example
 *.db
 *.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite3-wal
+*.sqlite3-shm
+*.log
+coverage/
+dist/
+build/
+.vercel/
 *.credentials.json
 supabase/.temp/
 
@@ -13,6 +25,7 @@ supabase/.temp/
 __pycache__/
 *.py[cod]
 .venv/
+venv/
 .pytest_cache/
 .pytest-tmp*/
 .pytest-*/
