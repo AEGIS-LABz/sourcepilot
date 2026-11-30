@@ -1,0 +1,17 @@
+SUPPLIER: Apex Instruments & Robotics Jaipur
+QUOTE NUMBER: QTN-2026-4418
+QUOTE DATE: 2026-11-30
+VALID UNTIL: 2026-12-15
+PAYMENT TERMS: 100% Advance via NEFT
+WARRANTY: 6 months seller warranty
+
+1 | ESP32-WROOM-32 38-Pin Development Board | 10 | 640.00 | 6800.00
+2 | HC-SR04 Ultrasonic Distance Sensor | 20 | 125.00 | 2500.00
+3 | DHT22 Digital Temperature & Humidity Sensor | 10 | 310.00 | 3100.00
+4 | L298N Dual H-Bridge Motor Driver Module | 5 | 215.00 | 1075.00
+5 | 60W Temperature Controlled Soldering Station | 2 | 1650.00 | 3300.00
+
+SUBTOTAL: 16775.00
+GST @ 18%: 3019.50
+SHIPPING: 550.00
+GRAND TOTAL: 20344.50

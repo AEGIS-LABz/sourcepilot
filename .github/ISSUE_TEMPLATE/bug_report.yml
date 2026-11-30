@@ -1,0 +1,24 @@
+name: Bug report
+description: Report an incorrect purchasing result or broken workflow.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "Use synthetic inputs. Do not include provider keys, session tokens, private quotations or other users' data."
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: Include expected behaviour and the smallest reproduction.
+    validations:
+      required: true
+  - type: textarea
+    id: input
+    attributes:
+      label: Synthetic request and constraints
+      description: Quantities, units, required specifications and relevant limits.
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment and evidence
+      description: Commit, browser, mode, sanitized error and screenshots if useful.

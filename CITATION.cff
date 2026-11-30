@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please credit SourcePilot and its maintainer when referring to this project."
+title: "SourcePilot: Scrapingdog-powered B2B procurement decisions"
+type: software
+authors:
+  - family-names: Sehra
+    given-names: Sarvesh
+    website: "https://github.com/playxgaming"
+repository-code: "https://github.com/playxgaming/sourcepilot"
+url: "https://github.com/playxgaming/sourcepilot"

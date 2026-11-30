@@ -1,0 +1,3 @@
+create index sourcepilot_purchasing_project_created on public.sourcepilot_purchasing_records(project_id,created_at desc);
+create index sourcepilot_purchasing_recorder on public.sourcepilot_purchasing_records(recorded_by);
+create index sourcepilot_notifications_project on public.sourcepilot_source_notifications(project_id,created_at desc);

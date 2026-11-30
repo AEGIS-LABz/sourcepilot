@@ -1,0 +1,6 @@
+Item,Quantity,MPN,Brand,Unit,Notes
+ESP32-WROOM-32 38-Pin Development Board,10,ESP32-WROOM-32,Espressif,pcs,Must be 38-pin (do not accept 30-pin)
+HC-SR04 Ultrasonic Distance Sensor,20,HC-SR04,,pcs,5V module
+DHT22 Digital Temperature and Humidity Sensor,10,DHT22,,pcs,Do not substitute DHT11
+L298N Dual H-Bridge Motor Driver Module,5,L298N,,pcs,With heatsink
+Soldering Station 60W Temperature Controlled,2,936-60W,,pcs,60W 230V AC with GST invoice

@@ -1,0 +1,36 @@
+# Environments & Secrets
+.env
+.env.local
+.env.*.local
+.env.*
+!.env.example
+*.db
+*.sqlite
+*.credentials.json
+supabase/.temp/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.pytest-tmp*/
+.pytest-*/
+.ruff_cache/
+*.egg-info/
+
+# Next.js / Node
+node_modules/
+apps/web/.next/
+apps/web/out/
+npm-debug.log*
+
+# Private account evidence and internal review artifacts
+/docs/verification/
+/docs/audits/
+/docs/presentations/
+/docs/handbook.md
+/docs/test-inputs.md
+*.tsbuildinfo
+.DS_Store
+Thumbs.db

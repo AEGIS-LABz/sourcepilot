@@ -1,0 +1,81 @@
+SourcePilot Evaluation & Non-Commercial License 1.0
+SPENCL-1.0
+
+Copyright (c) 2026 Sarvesh Sehra.
+
+1. Scope and ownership
+
+This license applies to original SourcePilot software, documentation and brand
+assets that Sarvesh Sehra (the Licensor) owns or is authorized to license and
+distributes with this notice (the Material). Ownership remains with the
+respective rights holders. This license does not replace third-party licenses.
+
+2. Limited permission
+
+Subject to these terms, the Licensor grants a nonexclusive, worldwide,
+royalty-free permission to view, download, run and privately modify the Material
+solely for personal study, teaching, noncommercial research and evaluation,
+and hackathon or competition judging.
+
+You may include attributed screenshots and limited excerpts in reviews,
+educational material and hackathon evaluation reports. Retain this notice in
+copies and credit Sarvesh Sehra and SourcePilot in public presentations of
+the Material. Do not imply endorsement by the Licensor.
+
+3. Uses requiring separate written permission
+
+Unless separately authorized in writing by the Licensor, you may not:
+(a) use the Material commercially, including paid products or services,
+    hosted services, resale, client deliverables or internal business operations;
+(b) redistribute, sublicense, sell or publicly host the Material or modified
+    versions, except for the platform and contribution permissions below;
+(c) remove or conceal copyright, license or attribution notices; or
+(d) use SourcePilot's names or logos to suggest endorsement or brand your own
+    product or service.
+
+Direct commercial permission requests to Sarvesh Sehra through
+https://github.com/playxgaming. A public repository is not a commercial license.
+
+4. Platform forks and proposed contributions
+
+Nothing here limits viewing and platform-native forking rights provided by the
+terms of the platform on which the Licensor publishes the Material. You may
+maintain an attributed fork on that platform solely for the noncommercial
+purposes in section 2 or to propose a contribution to the original SourcePilot
+repository. Keep this license with the fork. This exception grants no
+commercial or general redistribution permission.
+
+By intentionally submitting a contribution to the original repository, you
+represent that you have the right to submit it and authorize the Licensor to
+include it in SourcePilot under this license. You retain ownership of your
+original contribution unless separately agreed in writing. No rights in
+another person's work are granted by submitting it without authority.
+
+5. Termination
+
+These permissions terminate upon a material violation of these terms. Stop
+the unauthorized use and distribution. Rights and obligations that by their
+nature should survive termination do so.
+
+6. No warranty or purchasing guarantee
+
+THE MATERIAL IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+NONINFRINGEMENT. Supplier information, prices, stock, tax treatment and shipping
+may be incomplete or change. You are responsible for verifying purchasing
+decisions and compliance with applicable obligations.
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE LICENSOR AND CONTRIBUTORS
+ARE NOT LIABLE FOR CLAIMS, DAMAGES OR OTHER LIABILITY ARISING FROM USE OF THE
+MATERIAL, WHETHER IN CONTRACT, TORT OR OTHERWISE. Nothing excludes liability
+or rights that applicable law does not permit the parties to exclude.
+
+7. Third-party services and reserved rights
+
+You are responsible for your API accounts, charges and compliance with provider
+and source-site terms. This license grants no rights to third-party services,
+trademarks, scraped content, supplier listings or dependency code beyond rights
+you independently hold. All rights not expressly granted are reserved.
+
+This is a custom source-available license. It is not represented as an
+OSI-approved open-source license.
