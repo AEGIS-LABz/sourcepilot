@@ -29,7 +29,7 @@ const hero = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" 
 <text x="374" y="426" font-size="14" letter-spacing="1.3" fill="#DCE3D7">OR-TOOLS CP-SAT</text>
 <text x="64" y="512" font-size="12" letter-spacing="1.7" fill="#B3C0B4">BY SARVESH SEHRA</text>
 <text x="1136" y="512" text-anchor="end" font-size="12" letter-spacing="1.2" fill="#B3C0B4">BUILT FOR THE SCRAPINGDOG HACKATHON</text>
-<g transform="translate(885 148) scale(3.25)">${mark}</g>
+<g transform="translate(885 148) scale(3.25)" fill="none">${mark}</g>
 <text x="989" y="397" text-anchor="middle" font-size="13" letter-spacing="1.4" fill="#C8E66B">DISCOVER · VERIFY · DECIDE</text>
 </g>
 <path d="M24 556H1176" stroke="#C8E66B" stroke-width="4"/>
