@@ -102,7 +102,7 @@ const button = (label, bright) => svg(240, 52, [
 ]);
 for (const [name, source] of [
   ['hero', hero], ['architecture', architecture], ['decision-layer', decision],
-  ['open-app', button('Open live app', true)], ['judge-guide', button('Judge walkthrough', false)],
+  ['open-app', button('Open live app', true)], ['try-sample', button('Explore sample', false)],
 ]) {
   await fs.writeFile(path.join(out, name + '.svg'), source);
   await sharp(Buffer.from(source)).png().toFile(path.join(out, name + '.png'));

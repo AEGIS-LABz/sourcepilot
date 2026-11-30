@@ -4,13 +4,13 @@
 
 <a href="https://sourcepilot-olive.vercel.app"><img src="assets/readme/open-app.png" alt="Open the live SourcePilot app" width="220" height="48"></a>
 &nbsp;
-<a href="docs/demo.md"><img src="assets/readme/judge-guide.png" alt="Read the two-minute judge walkthrough" width="220" height="48"></a>
+<a href="https://sourcepilot-olive.vercel.app/sample"><img src="assets/readme/try-sample.png" alt="Explore the public SourcePilot sample" width="220" height="48"></a>
 
 **Scrapingdog-powered B2B procurement. Source-linked offers. Exact purchasing quantities.**
 
 [![SourcePilot checks](https://github.com/playxgaming/sourcepilot/actions/workflows/ci.yml/badge.svg)](https://github.com/playxgaming/sourcepilot/actions/workflows/ci.yml)
 [![Scrapingdog](https://img.shields.io/badge/Scrapingdog-Powered-B9FF66?style=flat-square&labelColor=1B2923)](docs/scrapingdog.md)
-[![Build](https://img.shields.io/badge/Build-Hackathon_MVP-263D35?style=flat-square&labelColor=1B2923)](docs/demo.md)
+[![Build](https://img.shields.io/badge/Build-Hackathon_MVP-263D35?style=flat-square&labelColor=1B2923)](#scope-and-next-steps)
 [![License](https://img.shields.io/badge/License-Custom_noncommercial-263D35?style=flat-square&labelColor=1B2923)](LICENSE)
 
 [Try the sample](https://sourcepilot-olive.vercel.app/sample) · [Scrapingdog integration](docs/scrapingdog.md) · [Architecture](docs/architecture.md) · [Run locally](#run-locally)
@@ -113,7 +113,7 @@ Gemini structures input and drafts text. Python computes financial totals. CP-SA
 
 [Architecture and trust boundaries →](docs/architecture.md)
 
-## A two-minute judge walkthrough
+## Using SourcePilot
 
 1. **Review a request.** Confirm quantities, units, budget and mandatory specifications.
 2. **Open Research activity.** Inspect endpoint usage, progress, failures and estimated credits.
@@ -124,8 +124,6 @@ Gemini structures input and drafts text. Python computes financial totals. CP-SA
 ![SourcePilot landing page in the Graphite and citrus identity](assets/readme/landing.png)
 
 > **Fresh research and saved evidence are different.** A new scan spends provider credits and can produce different results. The public `/sample` route is an explicitly labelled offline benchmark. Signed-in live research requires configured providers.
-
-[Demo requests and three-person presenter guide →](docs/demo.md)
 
 ## Engineering evidence
 

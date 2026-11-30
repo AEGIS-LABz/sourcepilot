@@ -44,6 +44,7 @@ npm-debug.log*
 /docs/presentations/
 /docs/handbook.md
 /docs/test-inputs.md
+/docs/internal/
 *.tsbuildinfo
 .DS_Store
 Thumbs.db
