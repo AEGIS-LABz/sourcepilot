@@ -4,7 +4,7 @@ SourcePilot is a hackathon MVP. A passing test suite does not establish producti
 
 ## Reporting a vulnerability
 
-Use GitHub private vulnerability reporting if it is available on this repository. Otherwise, contact [@playxgaming](https://github.com/playxgaming) to arrange a private report. A public issue may request a private channel but must not include credentials, session tokens, personal data, exploitable account details or private quotations.
+Use GitHub private vulnerability reporting if it is available on this repository. Otherwise, contact [@AEGIS-LABz](https://github.com/AEGIS-LABz) to arrange a private report. A public issue may request a private channel but must not include credentials, session tokens, personal data, exploitable account details or private quotations.
 
 Include the affected commit, a minimal synthetic reproduction, expected access boundary and observed impact. Do not access other users' data or run destructive or high-volume tests.
 

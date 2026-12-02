@@ -8,7 +8,7 @@
 
 **Scrapingdog-powered B2B procurement. Source-linked offers. Exact purchasing quantities.**
 
-[![SourcePilot checks](https://github.com/playxgaming/sourcepilot/actions/workflows/ci.yml/badge.svg)](https://github.com/playxgaming/sourcepilot/actions/workflows/ci.yml)
+[![SourcePilot checks](https://github.com/AEGIS-LABz/sourcepilot/actions/workflows/ci.yml/badge.svg)](https://github.com/AEGIS-LABz/sourcepilot/actions/workflows/ci.yml)
 [![Scrapingdog](https://img.shields.io/badge/Scrapingdog-Powered-B9FF66?style=flat-square&labelColor=1B2923)](docs/scrapingdog.md)
 [![Build](https://img.shields.io/badge/Build-Hackathon_MVP-263D35?style=flat-square&labelColor=1B2923)](#scope-and-next-steps)
 [![License](https://img.shields.io/badge/License-Custom_noncommercial-263D35?style=flat-square&labelColor=1B2923)](LICENSE)
@@ -146,7 +146,7 @@ The live evaluation also exercised four sourcing datasets producing 30 offer rec
 **Requirements:** Python 3.13, Node.js 24, npm, a Supabase project for signed-in workspaces, and provider credentials for live research.
 
 ```powershell
-git clone https://github.com/playxgaming/sourcepilot.git
+git clone https://github.com/AEGIS-LABz/sourcepilot.git
 cd sourcepilot
 Copy-Item .env.example .env
 ```
@@ -219,7 +219,7 @@ The proposed pilot is one electronics buying team and five representative reques
 
 ## Author and licensing
 
-Maintained by **[Sarvesh Sehra](https://github.com/playxgaming)** for the SourcePilot hackathon project and team.
+Maintained by **[Sarvesh Sehra](https://github.com/AEGIS-LABz)** for the SourcePilot hackathon project and team.
 
 Source available under the **[SourcePilot Evaluation & Non-Commercial License 1.0](LICENSE)**. Personal study, educational use, noncommercial evaluation and hackathon judging are permitted with attribution. Commercial use and redistribution require written permission, subject to the platform-forking and contribution exceptions. This custom restricted license is not an OSI-approved open-source license. Third-party components retain their own licenses.
 
